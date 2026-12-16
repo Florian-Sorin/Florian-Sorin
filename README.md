@@ -36,4 +36,4 @@ When the laptop closes: a fantasy novel (Tolkien, Robin Hobb), something on the 
   </tr>
 </table>
 
-<p align="right"><sub><i>Terminus. Tout le monde descend.</i></sub></p>
+<p align="right"><sub><i>Not all those who wander are lost.</i><br>J.R.R. Tolkien</sub></p>
