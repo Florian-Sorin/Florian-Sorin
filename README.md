@@ -29,10 +29,10 @@ When the laptop closes: a fantasy novel (Tolkien, Robin Hobb), something on the 
 
 <table>
   <tr>
-    <td align="center" width="25%">🎧<br><sub>LISTENING</sub><br><sub><b>Songs in the Key of Life</b><br>Stevie Wonder</sub></td>
-    <td align="center" width="25%">🎮<br><sub>PLAYING</sub><br><sub><b>Ocarina of Time</b><br>Nintendo · Switch 2</sub></td>
-    <td align="center" width="25%">📺<br><sub>BINGING</sub><br><sub><b>Succession</b><br>HBO · 2018–2023</sub></td>
-    <td align="center" width="25%">🎬<br><sub>SCREENING</sub><br><sub><b>The Return of the King</b><br>Peter Jackson</sub></td>
+    <td align="center" valign="top" width="25%">🎧<br><sub>LISTENING</sub><br><sub><b>Songs in the Key of Life</b><br>Stevie Wonder</sub></td>
+    <td align="center" valign="top" width="25%">🎮<br><sub>PLAYING</sub><br><sub><b>Ocarina of Time</b><br>Nintendo · Switch 2</sub></td>
+    <td align="center" valign="top" width="25%">📺<br><sub>BINGING</sub><br><sub><b>Succession</b><br>HBO · 2018–2023</sub></td>
+    <td align="center" valign="top" width="25%">🎬<br><sub>SCREENING</sub><br><sub><b>The Return of the King</b><br>Peter Jackson</sub></td>
   </tr>
 </table>
 
